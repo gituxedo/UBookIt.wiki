@@ -103,16 +103,16 @@ Similar apps: eBay, fb's buy/sell groups
 _planning your app_
 * lay out UI (paper prototype -> storyboards)
 * Implement fb/google login through firebase. 
-* Implement post listings feature.
+-* Implement post listings feature.-
 
 #### Week 2
 _finishing a usable build_
 * Implement textbook search.
 * Let users post listings and view details.
 * Add a flag/report option which deletes listing after 4 flags.
-* Add a text-messaging API to contact seller
 
 #### Week 3
+* Add a text-messaging API to contact seller
 * Implement private messaging or "preferred method of contact".
 * Add "rent book" feature, time permitting.
 
